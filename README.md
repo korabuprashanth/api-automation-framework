@@ -75,4 +75,4 @@ Requires the [Allure CLI](https://allurereport.org/docs/install/).
 | Product management | 2 | Create product returns 200, title is echoed back |
 
 ## Prashanth JK
-**Prashanth J Korabu** · [LinkedIn](https://linkedin.com/in/prashanth-korabu-54b252245) · [Email](prashanth.jkorabu@gmail.com)
+**Prashanth J Korabu** · [LinkedIn](https://linkedin.com/in/prashanth-korabu-54b252245) · [prashanth.jkorabu@gmail.com](mailto:prashanth.jkorabu@gmail.com)
