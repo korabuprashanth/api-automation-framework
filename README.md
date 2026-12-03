@@ -42,7 +42,7 @@ api-automation-framework/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/api-automation-framework.git
+git clone https://github.com/korabuprashanth/api-automation-framework.git
 cd api-automation-framework
 
 python -m venv venv
@@ -74,5 +74,5 @@ Requires the [Allure CLI](https://allurereport.org/docs/install/).
 | User management | 2 | Create user returns 200, username is echoed back |
 | Product management | 2 | Create product returns 200, title is echoed back |
 
-## Author
-**Your Name** · [LinkedIn](https://linkedin.com/in/your-profile) · [Email](mailto:you@example.com)
+## Prashanth JK
+**Prashanth J Korabu** · [LinkedIn](https://linkedin.com/in/prashanth-korabu-54b252245) · [Email](prashanth.jkorabu@gmail.com)
